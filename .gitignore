@@ -1,0 +1,5 @@
+game/
+xcode/
+build/
+logs/
+.DS_Store
