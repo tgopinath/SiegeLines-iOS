@@ -3,3 +3,4 @@ xcode/
 build/
 logs/
 .DS_Store
+*_BackUpThisFolder_ButDontShipItWithYourGame/
